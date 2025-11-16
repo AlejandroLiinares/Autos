@@ -1,0 +1,87 @@
+1. Creamos el entorno virtual con el comando 'python -m venv .venv'
+
+2. Activamos el entorno virtual con el comando
+
+3. Instalamos Django en el entorno virtual:
+    python.exe -m pip install django
+
+4. Creamos el proyecto con el comando:
+        django-admin startproject autos .
+
+5. Creamos los requisitos.txt con el comando:
+        pip freeze > requirements.txt
+
+6. Instalamos las dependencias con el comando:
+        pip install -r requirements.txt
+            Más actualización:
+            python.exe -m pip install --upgrade pip
+
+7. Abrimos un nuevo entorno virtual con todas las dependencias instaladas
+
+8. Creamos el archivo .gitignore
+
+9. Creamos la App:
+    python.exe manage.py startapp autosApp
+
+10. Guardamos cambios en git
+
+11. Creamos el archivo .env para conectar a la base de datos
+
+12. Creamos la base de datos directamente en MySQL:
+    nombre de la base de datos: autos
+
+13. Configuramos el archivo settings.py:
+        - Añadimos las aplicaciones instaladas en Installed Apps
+
+14. Reutilizamos y adaptamos el código del proyecto anterior.
+
+15. Afinamos detalles como la importacion de os y Path en settings.py
+        Y la verificación del error en "PUT" en el views.py.
+
+16. Creamos a un nuevo usuario con todos los privilegios en la base de datos 
+        'autos' 
+        Aqui sus credenciales:
+            usuario: bumblebee
+            contraseña: bmw2018
+
+17. Se me habia olvidado el forms.py JAJAJAJ
+
+18. Migramos los modelos jiji:
+    Python manage.py migrate
+
+**FUNCIONO**
+
+19. Creamos un superuser para poder hacer CRUD:
+    python.exe manage.py createsuperuser
+        user: bumblebee
+        email: bmbb@8.com
+        contraseña: bmbb2018
+
+20. Direcciones:
+        http://127.0.0.1:8000/admin/
+        http://127.0.0.1:8000/admin/autosApp/auto/
+        http://127.0.0.1:8000/admin/autosApp/auto/1
+
+21. Datos del usuario normal:
+        usuario: Ale
+        contraseña: Hola12345
+
+22. Creacion de grupos:
+        UsuariosViewAutos
+
+23. (MUCHOS PASOS DE REACT, DESPUES LOS ANOTAMOS)
+
+24. Rutas de la API
+        GET /autos/ → lista todos los autos.
+        GET /autos/1 → detalles de un auto.
+        POST /autos/ → crear un auto 
+        PUT /autos/1 → actualizar un auto.
+        DELETE /autos/1 → eliminar un auto.
+
+25. Credenciales de Victor:
+        usuario: Victor
+        contraseña: Victor123456
+
+26. Tambien tenemos que instalar Bootstrap, una vez que lo 
+      añadimos en el main.jsx:
+                npm install bootstrap
