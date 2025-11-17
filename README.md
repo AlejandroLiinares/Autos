@@ -13,7 +13,7 @@
 5. Debe consumir aplicar uno de los verbos (GET, PUT, POST, DELETE) desde un Front End.
 6. Debe dejar integrado JWT como lo indica el apunte en plataforma pero sin aplicar el decorador a la vista. En clases al revisar debe agregarlo y deberá denegar la petición si no está autorizado.
 
-## Rubrica (vista rápida)
+## Rubrica
 
 | Ítem | Puntos | Estado |
 |---|---:|---:|
@@ -37,6 +37,7 @@
 
 **Base de datos:**
 - MySQL 📊
+- SQLite
 
 **Lenguajes de programacion:**
 - Python 🐍
