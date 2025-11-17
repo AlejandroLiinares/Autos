@@ -24,7 +24,7 @@
 | API - READ                                     | 10 | ✅ |
 | API - UPDATE                                 | 10 | ✅ |
 | API - DELETE                                  | 10 | ✅ |
-| Front End (ej. fetch)                       | 15 | ✅ |
+| Front End                        | 15 | ✅ |
 | JWT integrado (endpoints)            | 15 | ✅ |
 | **Total**                                       | **100** | ✅ |
 
